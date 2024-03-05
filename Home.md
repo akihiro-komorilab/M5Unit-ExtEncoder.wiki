@@ -17,6 +17,7 @@
 `encoder.getEncoderValue()```
 ### ホイールの周長[mm]を設定する 
 `encoder.setPerimeter(uint32_t perimeter)`
+
 この値は`getMeterValue()`の戻り値に影響する。
 
 ## 留意事項
