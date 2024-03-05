@@ -11,7 +11,8 @@
 ## ビルドと書き込み
 [PlatformIO](https://platformio.org/) を使用する。
 
-## 改変方法
+## 利用方法
+詳細は `src/main.cpp` を参照のこと。
 ### エンコーダの値を取得する
 `encoder.getEncoderValue()```
 ### ホイールの周長[mm]を設定する 
