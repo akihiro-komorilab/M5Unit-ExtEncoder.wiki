@@ -11,5 +11,16 @@
 ## ビルドと書き込み
 [PlatformIO](https://platformio.org/) を使用する。
 
+## 改変方法
+### エンコーダの値を取得する
+`encoder.getEncoderValue()```
+### ホイールの周長[mm]を設定する 
+`encoder.setPerimeter(uint32_t perimeter)`
+この値は`getMeterValue()`の戻り値に影響する。
+
+## 留意事項
+* 画面描画は時間がかかるためパルスの検出精度に影響する。精度を高めたければ時間のかかる処理は最低限に抑えた方が良い。
+* ホイールの周長が長くなればなるほど角度分解能は下がるが、同じ距離を走行した場合のパルスの数は減る。角速度が高くなりすぎて値が飛ぶ場合にはホイールを大径化すると効果的。
+
 ## デモ
 [![](https://img.youtube.com/vi/Uv4n_Sw3WxQ/0.jpg)](https://www.youtube.com/watch?v=Uv4n_Sw3WxQ)
