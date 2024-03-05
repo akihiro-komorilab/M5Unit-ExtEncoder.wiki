@@ -12,4 +12,4 @@
 [PlatformIO](https://platformio.org/) を使用する。
 
 ## デモ
-<video src="https://youtu.be/Uv4n_Sw3WxQ"></video>
+[![](https://img.youtube.com/vi/Uv4n_Sw3WxQ/0.jpg)](https://www.youtube.com/watch?v=Uv4n_Sw3WxQ)
