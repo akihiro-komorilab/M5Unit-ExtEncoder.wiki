@@ -12,4 +12,4 @@
 [PlatformIO](https://platformio.org/) を使用する。
 
 ## デモ
-https://youtu.be/Uv4n_Sw3WxQ
+<video src="https://youtu.be/Uv4n_Sw3WxQ"></video>
